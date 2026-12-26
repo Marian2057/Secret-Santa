@@ -486,11 +486,12 @@ function render() {
         <div class="movie-title">${movie.title}</div>
 
         <div class="card-footer">
+        /*  
           <a class="watch-link" href="${movie.link}"
              target="_blank" rel="noopener noreferrer">
             Watch film ↗
           </a>
-
+       */
           <button class="watched ${watched.includes(movie.id) ? "done" : ""}"
             onclick="toggleWatched(${movie.id})">
             ${watched.includes(movie.id) ? "✓ Watched" : "○ To watch"}
